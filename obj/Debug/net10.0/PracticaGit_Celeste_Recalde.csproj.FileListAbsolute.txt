@@ -1,0 +1,15 @@
+C:\Users\celes\OneDrive\Desktop\Documentos\PJ5\PracticaGit_Celeste_Recalde\PracticaGit_Celeste_Recalde\bin\Debug\net10.0\PracticaGit_Celeste_Recalde.exe
+C:\Users\celes\OneDrive\Desktop\Documentos\PJ5\PracticaGit_Celeste_Recalde\PracticaGit_Celeste_Recalde\bin\Debug\net10.0\PracticaGit_Celeste_Recalde.deps.json
+C:\Users\celes\OneDrive\Desktop\Documentos\PJ5\PracticaGit_Celeste_Recalde\PracticaGit_Celeste_Recalde\bin\Debug\net10.0\PracticaGit_Celeste_Recalde.runtimeconfig.json
+C:\Users\celes\OneDrive\Desktop\Documentos\PJ5\PracticaGit_Celeste_Recalde\PracticaGit_Celeste_Recalde\bin\Debug\net10.0\PracticaGit_Celeste_Recalde.dll
+C:\Users\celes\OneDrive\Desktop\Documentos\PJ5\PracticaGit_Celeste_Recalde\PracticaGit_Celeste_Recalde\bin\Debug\net10.0\PracticaGit_Celeste_Recalde.pdb
+C:\Users\celes\OneDrive\Desktop\Documentos\PJ5\PracticaGit_Celeste_Recalde\PracticaGit_Celeste_Recalde\obj\Debug\net10.0\PracticaGit_Celeste_Recalde.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\celes\OneDrive\Desktop\Documentos\PJ5\PracticaGit_Celeste_Recalde\PracticaGit_Celeste_Recalde\obj\Debug\net10.0\PracticaGit_Celeste_Recalde.AssemblyInfoInputs.cache
+C:\Users\celes\OneDrive\Desktop\Documentos\PJ5\PracticaGit_Celeste_Recalde\PracticaGit_Celeste_Recalde\obj\Debug\net10.0\PracticaGit_Celeste_Recalde.AssemblyInfo.cs
+C:\Users\celes\OneDrive\Desktop\Documentos\PJ5\PracticaGit_Celeste_Recalde\PracticaGit_Celeste_Recalde\obj\Debug\net10.0\PracticaGit_Celeste_Recalde.csproj.CoreCompileInputs.cache
+C:\Users\celes\OneDrive\Desktop\Documentos\PJ5\PracticaGit_Celeste_Recalde\PracticaGit_Celeste_Recalde\obj\Debug\net10.0\PracticaGit_Celeste_Recalde.dll
+C:\Users\celes\OneDrive\Desktop\Documentos\PJ5\PracticaGit_Celeste_Recalde\PracticaGit_Celeste_Recalde\obj\Debug\net10.0\refint\PracticaGit_Celeste_Recalde.dll
+C:\Users\celes\OneDrive\Desktop\Documentos\PJ5\PracticaGit_Celeste_Recalde\PracticaGit_Celeste_Recalde\obj\Debug\net10.0\PracticaGit_Celeste_Recalde.pdb
+C:\Users\celes\OneDrive\Desktop\Documentos\PJ5\PracticaGit_Celeste_Recalde\PracticaGit_Celeste_Recalde\obj\Debug\net10.0\PracticaGit_Celeste_Recalde.genruntimeconfig.cache
+C:\Users\celes\OneDrive\Desktop\Documentos\PJ5\PracticaGit_Celeste_Recalde\PracticaGit_Celeste_Recalde\obj\Debug\net10.0\ref\PracticaGit_Celeste_Recalde.dll
+C:\Users\celes\OneDrive\Desktop\Documentos\PJ5\PracticaGit_Celeste_Recalde\PracticaGit_Celeste_Recalde\obj\Debug\net10.0\Practica.1DE88576.Up2Date
