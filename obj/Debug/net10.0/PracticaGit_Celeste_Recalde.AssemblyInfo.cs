@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PracticaGit_Celeste_Recalde")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c77f08e76fba483c1491819401a055340147320b")]
 [assembly: System.Reflection.AssemblyProductAttribute("PracticaGit_Celeste_Recalde")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PracticaGit_Celeste_Recalde")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
